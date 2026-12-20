@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astro-Verse</title>
+    <link rel="icon"
+        href="https://www.shutterstock.com/image-vector/saturn-planet-neon-icon-elements-260nw-1404988460.jpg">
+    <style>
+        body {
+            padding: 0%;
+            margin: 0%;
+            background: #030019;
+        }
+
+        header {
+            background: #030019;
+            color: white;
+            padding: 3px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0%;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: rgb(238, 229, 64);
+        }
+
+        .sec1 {
+            color: white;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            padding-left: 10px;
+            background:
+                linear-gradient(90deg, rgba(0, 0, 20, 0.8), transparent),
+                url("https://png.pngtree.com/thumb_back/fh260/background/20230611/pngtree-space-wallpapers-download-free-image_2929035.jpg") center/cover;
+        }
+
+        .div1 {
+            max-width: 650px;
+            padding: 10x;
+        }
+
+        .div1 h1 {
+            font-size: 40px;
+            line-height: 1.15;
+        }
+
+        .div1 h1 span {
+            font-size: 2em;
+            font-weight: bold;
+            color: #a855f7;
+            text-shadow: 2px 2px 10px #00eaff;
+        }
+
+        .div1 p {
+            line-height: 1.5;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 25px;
+            margin: 8px 5px 20px 0;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #a318f3, #1c94f7);
+            box-shadow: 0 0 15px #7700ff;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+        }
+
+        .div1 div {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .div1 div div {
+            display: flex;
+            justify-content: space-around;
+            background: rgba(15, 20, 80, 0.7);
+            border: 1px solid rgba(31, 41, 146, 0.7);
+            border-radius: 20px;
+            height: 80%;
+            box-sizing: border-box;
+        }
+
+        .sec2 {
+            background:
+                linear-gradient(90deg, rgba(0, 0, 20, 0.8), transparent),
+                url("https://img.magnific.com/premium-photo/space-scenery-with-earth-sun_99233-56421.jpg?semt=ais_hybrid&w=740&q=80") center/cover;
+            color: white;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .div3 {
+            display: flex;
+        }
+
+        .div3 h1 {
+            margin: 20px;
+            font-size: 50px;
+        }
+
+        .div3 div {
+            height: 200px;
+            width: 300px;
+        }
+
+        .div3 div img {
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+        }
+
+        .div2 {
+            padding: 5%;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            text-align: center;
+        }
+
+        .div2 div {
+            background: rgba(12, 15, 55, 0.85);
+            border: 1px solid #5540aa;
+            border-radius: 20px;
+            padding: 5px;
+            text-align: center;
+            transition: 0.4s;
+            overflow: hidden;
+            box-shadow: 0 0 10px #00aaff;
+        }
+
+        .div2 div:hover {
+            transform: translateY(-8px);
+        }
+
+        .div2 div img {
+            height: 100px;
+            width: 100px;
+            border-radius: 30%;
+        }
+
+        .sec3 {
+            background:
+                linear-gradient(90deg, rgba(0, 0, 20, 0.8), transparent),
+                url("https://media.istockphoto.com/id/1324502854/photo/space-shuttle-in-space-near-earth-planet-stratosphere-of-earth-spaceship-on-orbit-view-from.jpg?s=612x612&w=0&k=20&c=Sh7sm_HWVjZk_m4HlyyW1wTyvmLK1nwjOXWdbfvHyYo=") center/cover;
+            color: white;
+        }
+
+        .div4 {
+            display: flex;
+        }
+
+        .div4 div img {
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+        }
+
+        .div4 div h1 {
+            font-size: 50px;
+        }
+
+        .div4 div p {
+            font-size: 20px;
+        }
+
+        .div5-1 {
+            display: flex;
+            background: rgba(12, 15, 55, 0.85);
+            border: 1px solid #5540aa;
+            border-radius: 20px;
+            padding: 10px;
+            transition: 0.4s;
+            overflow: hidden;
+            box-shadow: 0 0 10px #00aaff;
+            height: 200px;
+            width: 400px;
+        }
+
+        .div5-1:hover {
+            transform: translateY(-8px);
+        }
+
+        .div5-1 img {
+            height: 100%;
+            width: 150%;
+        }
+
+        .div5 {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            margin-top: 20px;
+            flex-direction: column;
+            height: 600px;
+            width: 800px;
+            transform: translateX(300px);
+            padding: 0px;
+        }
+
+        .div5-2 {
+            transform: translateX(150px);
+        }
+
+        .sec4 {
+            background:
+                linear-gradient(90deg, rgba(0, 0, 20, 0.8), transparent),
+                url("https://i.pinimg.com/736x/5a/f3/2c/5af32c39c68d97deb7622b58462f7e85.jpg") center/cover;
+            color: white;
+            padding: 20px;
+        }
+
+        .div6 {
+            display: flex;
+            font-size: 20px;
+        }
+
+        .div6 div img {
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+        }
+
+        .div7 {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: repeat(3, 0.1fr);
+            text-align: center;
+        }
+
+        .div8 {
+            display: flex;
+            background: rgba(12, 15, 55, 0.85);
+            border: 1px solid #5540aa;
+            border-radius: 20px;
+            padding: 10px;
+            width: 400px;
+            transition: 0.4s;
+            overflow: hidden;
+            box-shadow: 0 0 10px #00aaff;
+        }
+
+        .div8 div img {
+            height: 100px;
+            width: 100px;
+        }
+
+        .sec5 {
+            background:
+                linear-gradient(90deg, rgba(0, 0, 20, 0.8), transparent),
+                url("https://i.pinimg.com/736x/57/c2/f6/57c2f6806fae562be60ead921db859ea.jpg") center/cover;
+            color: white;
+            padding: 20px;
+        }
+
+        .div9 {
+            padding: 5%;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            text-align: center;
+        }
+
+        .div9-1 {
+            background: rgba(12, 15, 55, 0.85);
+            border: 1px solid #5540aa;
+            border-radius: 20px;
+            padding: 10px;
+            width: 300px;
+            height: 200px;
+            transition: 0.4s;
+            overflow: hidden;
+            box-shadow: 0 0 10px #00aaff;
+        }
+
+        .div9-1 img {
+            height: 100px;
+            width: 200px;
+        }
+
+        .sec6 {
+            background:
+                linear-gradient(90deg, rgba(0, 0, 20, 0.8), transparent),
+                url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUZ52fwGIfeQOC5kRN-EOT56PS95sSvZZO3BQonhycb7Gf5_W6WyNY9XRI&s=10") center/cover;
+            color: white;
+            padding: 20px;
+        }
+
+        .div10 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            max-width: 1000px;
+            margin: auto;
+            margin-top: 60px;
+        }
+
+        .div10-1,
+        form {
+            padding: 20px;
+            border: 1px solid #5737b9;
+            border-radius: 20px;
+            background: rgba(10, 10, 60, 0.8);
+        }
+
+        .div10 p {
+            padding: 10px 5px;
+            border-bottom: 1px solid #423b83;
+            line-height: 1.6;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            padding-right: 50px;
+            border: 1px solid #5737b9;
+            border-radius: 20px;
+            background: rgba(10, 10, 60, 0.8);
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #4540bd;
+            border-radius: 10px;
+            background: rgba(30, 30, 110, 0.8);
+            color: white;
+            outline: none;
+            font-family: Arial;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #00eaff;
+            box-shadow: 0 0 10px #00bfff;
+        }
+
+        input::placeholder,
+        textarea::placeholder {
+            color: #ddd;
+        }
+
+        button {
+            padding: 20px;
+            border: none;
+            border-radius: 25px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            background: linear-gradient(90deg, #a000ff, #00bfff);
+            transition: 0.3s;
+            width: 110%;
+        }
+
+        button:hover {
+            transform: scale(1.04);
+            box-shadow: 0 0 20px #00eaff;
+        }
+
+        footer {
+            color: white;
+            padding: 10px;
+            font-size: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2>🪐AstroVerse</h2>
+        <nav>
+            <a href="#home">Home </a>
+            <a href="#planets">Planets </a>
+            <a href="#missions">Missions </a>
+            <a href="#about">About </a>
+            <a href="#contact">Contact </a>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="sec1">
+            <div class="div1">
+                <h1>Explore the<br>
+                    <span>Universe</span><br>
+                    with AstroVerse
+                </h1>
+                <p>Discover planets, learn about space,<br>
+                    and journey beyond the stars!</p>
+                <a href="#planets" class="btn">🚀 Start Exploring →</a>
+                <a href="https://youtu.be/libKVRa01L8?t=10" class="btn ">▶ Watch Video</a>
+                <div>
+                    <div>
+                        <p>🚀<b>8 Planets</b><small> in our Solar System</small></p>
+                    </div>
+                    <div>
+                        <p>🌌<b>100+ Galaxies</b><small> in the Universe</small></p>
+                    </div>
+                    <div>
+                        <p>🔭<b>50+ Missions</b><small> to Space</small></p>
+                    </div>
+                    <div>
+                        <p>⭐<b>Countless</b><small> Discoveries</small></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="planets" class="sec2">
+            <div class="div3">
+                <div>
+                    <img src="https://i.pinimg.com/736x/8d/53/4c/8d534c18762e07e79bb49fe04b7faf75.jpg" alt="image">
+                </div>
+                <div>
+                    <h1>The Planets</h1>
+                    <p>Discover the amazing planets in our solar system</p>
+                </div>
+            </div>
+            <div class="div2">
+                <div>
+                    <img src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:224,cw:576,ch:576,q:80,w:576/fjbeeRiPRQjQNhizwy7cWX.jpg"
+                        alt="mercury image">
+                    <h3>Mercury</h3>
+                    <p>Smallest planet closest to the Sun</p>
+                    <a href="https://science.nasa.gov/mercury/" class="btn ">Learn More→</a>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/736x/bf/07/38/bf0738bd496dbebc0c4beb6d862bc43c.jpg"
+                        alt="Venus image">
+                    <h3>Venus</h3>
+                    <p>Hottest planet with thick clouds</p>
+                    <a href="https://science.nasa.gov/venus/" class="btn ">Learn More→</a>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/736x/70/63/4b/70634bcc3fb4584cc21e72c79d394df6.jpg"
+                        alt="earth image">
+                    <h3>Earth</h3>
+                    <p>Our home a unique planet!</p>
+                    <a href="https://science.nasa.gov/earth/facts/" class="btn ">Learn More→</a>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/736x/a9/6b/20/a96b20b76aaa9603c8c0bc2f97b567a3.jpg" alt="mars image">
+                    <h3>Mars</h3>
+                    <p>A red planet with possible life.</p>
+                    <a href="https://science.nasa.gov/mars/facts/" class="btn ">Learn More→</a>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/736x/a0/ac/73/a0ac73fea7495060b93cdbbe3e623c6e.jpg"
+                        alt="jupiter image">
+                    <h3>Jupiter</h3>
+                    <p>Largest planet with a Great Red spot</p>
+                    <a href="https://science.nasa.gov/jupiter/" class="btn ">Learn More→</a>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/1200x/03/89/d1/0389d165a3f3c4852f1709cc7e8d4b34.jpg"
+                        alt="satrun image">
+                    <h3>Satrun</h3>
+                    <p>Famous for its beautiful rings</p>
+                    <a href="https://science.nasa.gov/saturn/facts/" class="btn ">Learn More→</a>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/736x/31/ce/10/31ce109137dca98be83e3c8c7a38dac1.jpg"
+                        alt="uranus image">
+                    <h3>Uranus</h3>
+                    <p>Tilts on its side</p>
+                    <a href="https://science.nasa.gov/uranus/facts/" class="btn ">Learn More→</a>
+                </div>
+                <div>
+                    <img src="https://i.pinimg.com/1200x/b0/a9/a1/b0a9a1b4f977d5242b1c4139a31d9309.jpg"
+                        alt="neptune image">
+                    <h3>Neptune</h3>
+                    <p>Farthest planet in our Solar System</p>
+                    <a href="https://science.nasa.gov/neptune/" class="btn ">Learn More→</a>
+                </div>
+        </section>
+        <section class="sec3" id="missions">
+            <div class="div4">
+                <div>
+                    <img src="https://i.pinimg.com/736x/a1/28/23/a128230e456ced0ed50351cf9bf4852d.jpg" alt="image">
+                </div>
+                <div>
+                    <h1>Space Missions</h1>
+                    <p>Historic and upcoming missions<br>
+                        that explore the unknown</p>
+                </div>
+            </div>
+            <div class="div5">
+                <div class="div5-1">
+                    <div>
+                        <h3>Apollo 11 (1969)</h3>
+                        <p>First humans on the moon.</p>
+                    </div>
+                    <div>
+                        <img src="https://i.pinimg.com/1200x/42/0c/e1/420ce14c2bd7ca9a1aac64f450869933.jpg"
+                            alt="moon image">
+                    </div>
+                </div>
+                <div class="div5-1">
+                    <div>
+                        <h3>Hubble Telescope (1990)</h3>
+                        <p>A new view of the universe</p>
+                    </div>
+                    <div>
+                        <img src="https://i.pinimg.com/736x/bf/3b/6e/bf3b6e55f270a294a8623483eadad81d.jpg"
+                            alt="telescope image">
+                    </div>
+                </div>
+                <div class="div5-1">
+                    <div>
+                        <h3>Mars Rover (Curiosity)</h3>
+                        <p>Exploring the red planet</p>
+                    </div>
+                    <div>
+                        <img src="https://i.pinimg.com/1200x/e8/26/70/e82670846cb6429552dbb599f0decac6.jpg"
+                            alt="Mars image">
+                    </div>
+                </div>
+                <div class="div5-1">
+                    <div>
+                        <h3>James Webb Telescope</h3>
+                        <p>Deeper look into the cosmos</p>
+                    </div>
+                    <div>
+                        <img src="https://i.pinimg.com/736x/ba/dc/3a/badc3a06167c7ef6631ae20aae8cab36.jpg"
+                            alt="james telescope">
+                    </div>
+                </div>
+                <div class="div5-2">
+                    <a href="https://www.nasa.gov/nasa-missions/" class="btn ">Explore More→</a>
+                </div>
+            </div>
+        </section>
+        <section class="sec4" id="about">
+            <div class="div6">
+                <div>
+                    <img src="https://i.pinimg.com/736x/8d/53/4c/8d534c18762e07e79bb49fe04b7faf75.jpg" alt="image">
+                </div>
+                <div>
+                    <h1>About AstroVerse</h1>
+                    <p>Our mission is to bring the wonders of the space
+                        <br>colser to you.
+                    </p>
+                </div>
+            </div>
+            <div>
+                <p>AstroVerse is a space exploration platform<br>
+                    dedicated to sharing knowledge about planets,<br>
+                    galaxies, and the latest discoveries in astronomy.</p>
+            </div>
+            <div class="div7">
+                <div>
+                    <h1>🔭</h1>
+                    <h4>Learn</h4>
+                    <p>About Space</p>
+                </div>
+                <div>
+                    <h1>💡</h1>
+                    <h4>Discover</h4>
+                    <p>New Facts</p>
+                </div>
+                <div>
+                    <h1>🚀</h1>
+                    <h4>Be Inspired</h4>
+                </div>
+            </div>
+            <div class="div8">
+                <div>
+                    <img src="https://i.pinimg.com/736x/a1/28/23/a128230e456ced0ed50351cf9bf4852d.jpg" alt="image">
+                </div>
+                <div>
+                    <h3>Our Vision</h3>
+                    <p>To inspire curiosity and make space accessible <br>
+                        to everyone</p>
+                </div>
+            </div>
+            <div class="div8-1">
+                <a href="#contact" class="btn ">Explore More→</a>
+            </div>
+        </section>
+        <section class="sec5">
+            <div class="div6">
+                <div>
+                    <img src="https://i.pinimg.com/736x/8d/53/4c/8d534c18762e07e79bb49fe04b7faf75.jpg" alt="image">
+                </div>
+                <div>
+                    <h1>Beyond Planets</h1>
+                    <p>Explore more fascinating wonders of space</p>
+                </div>
+            </div>
+            <div class="div9">
+                <div class="div9-1">
+                    <img src="https://i.pinimg.com/1200x/c0/30/ab/c030abe6b95fc50c3426122781c9de05.jpg" alt="sun image">
+                    <h3>The Sun</h3>
+                    <p>A hot star at the<br>
+                        center of our system</p>
+                </div>
+                <div class="div9-1">
+                    <img src="https://i.pinimg.com/1200x/de/af/eb/deafebed435655e72c51f979e59306b5.jpg"
+                        alt="moon image">
+                    <h3>The Moon</h3>
+                    <p>Our natural satailite</p>
+                </div>
+                <div class="div9-1">
+                    <img src="https://i.pinimg.com/1200x/54/50/5d/54505ddc465e76fb4dd4797bf971faff.jpg"
+                        alt="star image">
+                    <h3>Stars</h3>
+                    <p>Giant balls oh hot gas</p>
+                </div>
+                <div class="div9-1">
+                    <img src="https://i.pinimg.com/1200x/37/f2/b0/37f2b0cf433848dbb7d0f5d537b91a8c.jpg"
+                        alt="galaxy image">
+                    <h3>Galaxies</h3>
+                    <p>Vast collections<br>
+                        of stars</p>
+                </div>
+                <div class="div9-1">
+                    <img src="https://i.pinimg.com/1200x/1b/ad/72/1bad7218798c77e89d4a362cec6cd107.jpg"
+                        alt="nebulae image">
+                    <h3>Nebulae</h3>
+                    <p>Clouds of gas and dust</p>
+                </div>
+                <div class="div9-1">
+                    <img src="https://i.pinimg.com/736x/07/9d/58/079d5852ace660514e453939939347ab.jpg"
+                        alt="blackhole image">
+                    <h3>Black Hole</h3>
+                    <p>A mysterious cosmic<br>
+                        phenomenon</p>
+                </div>
+            </div>
+            <div class="div8">
+                <div>
+                    <img src="https://i.pinimg.com/736x/e5/3c/a0/e53ca07cd965aae5eddd025b1917b2c2.jpg" alt="image">
+                </div>
+                <div>
+                    <h3>Fun Facts</h3>
+                    <p>A teaspoon of neutron star material would<br>
+                        weight about 1 billion tons on Earth</p>
+                </div>
+            </div>
+        </section>
+        <section class="sec6" id="contact">
+            <div class="div4">
+                <div>
+                    <img src="https://i.pinimg.com/736x/a1/28/23/a128230e456ced0ed50351cf9bf4852d.jpg" alt="image">
+                </div>
+                <div>
+                    <h1>Get in Touch</h1>
+                    <p>Have questions? We'd love to hear from you!</p>
+                </div>
+            </div>
+            <div class="div10">
+                <div class="div10-1">
+                    <p>📧 info@astroverse.com</p>
+                    <p>📞 +91 98765 43210</p>
+                    <p>📍 123 Space Street,<br>Galaxy City, Earth</p>
+                    <p>🌐 Facebook | YouTube | Instagram</p>
+                </div>
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message →</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 AstroVerse | Explore. Learn. Dream.🚀</p>
+        <p>By Garima Sharma</p>
+    </footer>
+</body>
+
+</html>
